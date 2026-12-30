@@ -1,0 +1,1472 @@
+[
+    {
+        "id": "TC-001",
+        "category": "Transfers",
+        "question": "Quel est le plafond journalier de virement ?",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-002",
+        "category": "Transfers",
+        "question": "Quel est le plafond mensuel de virement ?",
+        "expected_answer": "100 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-003",
+        "category": "Transfers",
+        "question": "Quel est le montant minimum d'un virement ?",
+        "expected_answer": "10 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-004",
+        "category": "Transfers",
+        "question": "Combien coûte un virement interbancaire ?",
+        "expected_answer": "5 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-005",
+        "category": "Transfers",
+        "question": "Combien coûte un virement international ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-006",
+        "category": "Cards",
+        "question": "Quels sont les frais annuels de la carte Visa Classic ?",
+        "expected_answer": "150 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-007",
+        "category": "Cards",
+        "question": "Quels sont les frais annuels de la carte Visa Gold ?",
+        "expected_answer": "350 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-008",
+        "category": "Cards",
+        "question": "Combien coûte la carte Visa Platinum par an ?",
+        "expected_answer": "700 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-009",
+        "category": "Cards",
+        "question": "Quel est le plafond de retrait journalier ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-010",
+        "category": "Cards",
+        "question": "Combien coûte le remplacement d'une carte bancaire ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-011",
+        "category": "Accounts",
+        "question": "Quels sont les frais mensuels de gestion du compte ?",
+        "expected_answer": "15 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-012",
+        "category": "Accounts",
+        "question": "Quel est le dépôt initial minimum ?",
+        "expected_answer": "100 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-013",
+        "category": "Accounts",
+        "question": "Quel est l'âge minimum pour ouvrir un compte sans représentant légal ?",
+        "expected_answer": "18 ans",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-014",
+        "category": "Loans",
+        "question": "Quel est le taux annuel du crédit personnel ?",
+        "expected_answer": "6 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-015",
+        "category": "Loans",
+        "question": "Quel est le taux annuel du crédit immobilier ?",
+        "expected_answer": "4,5 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-016",
+        "category": "Loans",
+        "question": "Quelle est la durée maximale du crédit personnel ?",
+        "expected_answer": "7 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-017",
+        "category": "Loans",
+        "question": "Quelle est la durée maximale du crédit immobilier ?",
+        "expected_answer": "25 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-018",
+        "category": "Loans",
+        "question": "Quel est le revenu mensuel minimum pour demander un crédit personnel ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-019",
+        "category": "Semantic Search",
+        "question": "Combien d'argent puis-je envoyer chaque jour ?",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-020",
+        "category": "Semantic Search",
+        "question": "Pendant combien de temps ma carte bancaire reste-t-elle valable ?",
+        "expected_answer": "4 ans",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-021",
+        "category": "Transfers",
+        "question": "Je souhaite envoyer de l'argent aujourd'hui. Quel montant maximum puis-je transférer dans la journée ?",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-022",
+        "category": "Transfers",
+        "question": "Je souhaite effectuer plusieurs virements ce mois-ci. Quel est le montant total autorisé ?",
+        "expected_answer": "100 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-023",
+        "category": "Transfers",
+        "question": "Je voudrais tester un nouveau bénéficiaire avec une petite somme. Quel est le minimum autorisé ?",
+        "expected_answer": "10 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-024",
+        "category": "Transfers",
+        "question": "Mon bénéficiaire possède un compte dans une autre banque au Maroc. Combien coûte le transfert ?",
+        "expected_answer": "5 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-025",
+        "category": "Transfers",
+        "question": "Je souhaite envoyer de l'argent à un membre de ma famille à l'étranger. Quels sont les frais ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-026",
+        "category": "Cards",
+        "question": "Je souhaite obtenir une carte bancaire Visa Classic. Quel budget annuel dois-je prévoir ?",
+        "expected_answer": "150 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-027",
+        "category": "Cards",
+        "question": "Je voudrais passer à la carte Visa Gold. Quel montant vais-je payer chaque année ?",
+        "expected_answer": "350 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-028",
+        "category": "Cards",
+        "question": "Je cherche une carte haut de gamme et je souhaite connaître le tarif annuel de la Visa Platinum.",
+        "expected_answer": "700 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-029",
+        "category": "Cards",
+        "question": "Je souhaite retirer des espèces au distributeur. Combien puis-je retirer au maximum aujourd'hui ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-030",
+        "category": "Cards",
+        "question": "Ma carte bancaire est endommagée. Combien dois-je payer pour la remplacer ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-031",
+        "category": "Accounts",
+        "question": "Je prépare mon budget mensuel. Combien la banque prélève-t-elle pour la gestion de mon compte ?",
+        "expected_answer": "15 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-032",
+        "category": "Accounts",
+        "question": "Je souhaite ouvrir un compte bancaire. Quelle somme dois-je déposer au minimum ?",
+        "expected_answer": "100 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-033",
+        "category": "Accounts",
+        "question": "Je souhaite ouvrir mon propre compte bancaire sans autorisation parentale. Quel âge dois-je avoir ?",
+        "expected_answer": "18 ans",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-034",
+        "category": "Loans",
+        "question": "Je souhaite financer un projet personnel. Quel taux d'intérêt annuel appliquez-vous ?",
+        "expected_answer": "6 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-035",
+        "category": "Loans",
+        "question": "Je souhaite acheter un appartement avec un prêt immobilier. Quel est le taux annuel proposé ?",
+        "expected_answer": "4,5 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-036",
+        "category": "Loans",
+        "question": "Je souhaite rembourser mon prêt personnel sur la période la plus longue possible. Quelle est cette durée ?",
+        "expected_answer": "7 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-037",
+        "category": "Loans",
+        "question": "Je souhaite étaler le remboursement de mon logement. Sur combien d'années au maximum puis-je emprunter ?",
+        "expected_answer": "25 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-038",
+        "category": "Loans",
+        "question": "Je voudrais déposer un dossier de prêt personnel. Combien dois-je gagner chaque mois au minimum ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-039",
+        "category": "Cards",
+        "question": "Je viens de recevoir une nouvelle carte bancaire. Au bout de combien d'années va-t-elle expirer ?",
+        "expected_answer": "4 ans",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-040",
+        "category": "Transfers",
+        "question": "plafon virmant par jour ?",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-041",
+        "category": "Transfers",
+        "question": "plafon mensuel des viremnts ?",
+        "expected_answer": "100 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-042",
+        "category": "Transfers",
+        "question": "montan minimum virmnt ?",
+        "expected_answer": "10 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-043",
+        "category": "Transfers",
+        "question": "frais virmant interbancair ?",
+        "expected_answer": "5 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-044",
+        "category": "Transfers",
+        "question": "tarif viremen internationnal ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-045",
+        "category": "Cards",
+        "question": "prix anuel carte visa clasic ?",
+        "expected_answer": "150 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-046",
+        "category": "Cards",
+        "question": "cotisasion anuelle visa golde ?",
+        "expected_answer": "350 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-047",
+        "category": "Cards",
+        "question": "frais annuels visa platinium ?",
+        "expected_answer": "700 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-048",
+        "category": "Cards",
+        "question": "plafon retrai carte par jour ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-049",
+        "category": "Cards",
+        "question": "prix remplacemnt carte bancair ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-050",
+        "category": "Accounts",
+        "question": "frais geston compte par moi ?",
+        "expected_answer": "15 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-051",
+        "category": "Accounts",
+        "question": "depot minmum ouvertur compte ?",
+        "expected_answer": "100 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-052",
+        "category": "Accounts",
+        "question": "age mini ouvrir compt sans representant legal ?",
+        "expected_answer": "18 ans",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-053",
+        "category": "Loans",
+        "question": "taux anuel credi personel ?",
+        "expected_answer": "6 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-054",
+        "category": "Loans",
+        "question": "taux anuel credit imobilier ?",
+        "expected_answer": "4,5 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-055",
+        "category": "Loans",
+        "question": "duree max du credi personel ?",
+        "expected_answer": "7 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-056",
+        "category": "Loans",
+        "question": "dure maximal du credit imobilier ?",
+        "expected_answer": "25 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-057",
+        "category": "Loans",
+        "question": "salaire minmum mensuel credit personel ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-058",
+        "category": "Cards",
+        "question": "duree validite carte banquaire ?",
+        "expected_answer": "4 ans",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-059",
+        "category": "Transfers",
+        "question": "What is the daily transfer limit?",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-060",
+        "category": "Transfers",
+        "question": "What is the monthly transfer limit?",
+        "expected_answer": "100 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-061",
+        "category": "Transfers",
+        "question": "What is the minimum transfer amount?",
+        "expected_answer": "10 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-062",
+        "category": "Transfers",
+        "question": "How much does a domestic interbank transfer cost?",
+        "expected_answer": "5 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-063",
+        "category": "Transfers",
+        "question": "How much does an international transfer cost?",
+        "expected_answer": "50 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-064",
+        "category": "Cards",
+        "question": "What is the annual fee for a Visa Classic card?",
+        "expected_answer": "150 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-065",
+        "category": "Cards",
+        "question": "How much does a Visa Gold card cost per year?",
+        "expected_answer": "350 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-066",
+        "category": "Cards",
+        "question": "What is the annual fee for Visa Platinum?",
+        "expected_answer": "700 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-067",
+        "category": "Cards",
+        "question": "What is the daily cash withdrawal limit?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-068",
+        "category": "Cards",
+        "question": "How much does replacing a bank card cost?",
+        "expected_answer": "50 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-069",
+        "category": "Accounts",
+        "question": "What is the monthly account maintenance fee?",
+        "expected_answer": "15 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-070",
+        "category": "Accounts",
+        "question": "What is the minimum deposit to open an account?",
+        "expected_answer": "100 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-071",
+        "category": "Accounts",
+        "question": "How old must I be to open an account without a legal guardian?",
+        "expected_answer": "18 ans",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-072",
+        "category": "Loans",
+        "question": "What is the annual interest rate on a personal loan?",
+        "expected_answer": "6 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-073",
+        "category": "Loans",
+        "question": "What is the annual mortgage interest rate?",
+        "expected_answer": "4,5 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-074",
+        "category": "Loans",
+        "question": "What is the maximum personal loan term in years?",
+        "expected_answer": "7 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-075",
+        "category": "Loans",
+        "question": "What is the maximum mortgage duration in years?",
+        "expected_answer": "25 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-076",
+        "category": "Loans",
+        "question": "What is the minimum monthly income required to apply for a personal loan?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-077",
+        "category": "Cards",
+        "question": "How many years is my bank card valid for?",
+        "expected_answer": "4 ans",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-078",
+        "category": "Transfers",
+        "question": "شحال نقدر نحول من الفلوس فنهار واحد؟",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-079",
+        "category": "Transfers",
+        "question": "شحال نقدر نحول من الفلوس فشهر واحد؟",
+        "expected_answer": "100 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-080",
+        "category": "Transfers",
+        "question": "شنو هو أقل مبلغ نقدر نحول؟",
+        "expected_answer": "10 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-081",
+        "category": "Transfers",
+        "question": "شحال كيكلّف التحويل لبنك آخر فالمغرب؟",
+        "expected_answer": "5 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-082",
+        "category": "Transfers",
+        "question": "شحال كيكلّف التحويل البنكي للخارج؟",
+        "expected_answer": "50 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-083",
+        "category": "Cards",
+        "question": "شحال كنخلص فالعام على كارت Visa Classic؟",
+        "expected_answer": "150 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-084",
+        "category": "Cards",
+        "question": "شحال كتكلّف كارت Visa Gold فالعام؟",
+        "expected_answer": "350 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-085",
+        "category": "Cards",
+        "question": "شحال الثمن السنوي ديال كارت Visa Platinum؟",
+        "expected_answer": "700 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-086",
+        "category": "Cards",
+        "question": "شحال نقدر نسحب بالكارت فنهار واحد؟",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-087",
+        "category": "Cards",
+        "question": "شحال غادي نخلص باش نبدل الكارت البنكية ديالي؟",
+        "expected_answer": "50 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-088",
+        "category": "Accounts",
+        "question": "شحال كيقتاطعو ليا كل شهر على تسيير الحساب؟",
+        "expected_answer": "15 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-089",
+        "category": "Accounts",
+        "question": "شحال خاصني نحط على الأقل ملي نحل الحساب؟",
+        "expected_answer": "100 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-090",
+        "category": "Accounts",
+        "question": "شحال خاص يكون فعمري باش نحل حساب بلا ولي قانوني؟",
+        "expected_answer": "18 ans",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-091",
+        "category": "Loans",
+        "question": "شحال هي نسبة الفائدة السنوية ديال القرض الشخصي؟",
+        "expected_answer": "6 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-092",
+        "category": "Loans",
+        "question": "شحال هي نسبة الفائدة السنوية ديال قرض السكن؟",
+        "expected_answer": "4,5 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-093",
+        "category": "Loans",
+        "question": "شحال من عام على الأكثر نقدر نخلص فيه القرض الشخصي؟",
+        "expected_answer": "7 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-094",
+        "category": "Loans",
+        "question": "شحال من عام كحد أقصى باش نرد قرض السكن؟",
+        "expected_answer": "25 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-095",
+        "category": "Loans",
+        "question": "شحال خاصني ندخل فالشهر باش نطلب قرض شخصي؟",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-096",
+        "category": "Cards",
+        "question": "شحال من عام كتبقى الكارت البنكية صالحة؟",
+        "expected_answer": "4 ans",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-097",
+        "category": "Transfers",
+        "question": "On m'a indiqué 10 000 MAD pour le plafond journalier de virement. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-098",
+        "category": "Transfers",
+        "question": "On m'a indiqué 80 000 MAD pour le plafond mensuel de virement. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "100 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-099",
+        "category": "Transfers",
+        "question": "On m'a indiqué 1 MAD pour le montant minimum d'un virement. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "10 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-100",
+        "category": "Transfers",
+        "question": "On m'a indiqué 15 MAD pour les frais d'un virement interbancaire. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "5 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-101",
+        "category": "Transfers",
+        "question": "On m'a indiqué 100 MAD pour les frais d'un virement international. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-102",
+        "category": "Cards",
+        "question": "On m'a indiqué 200 MAD pour la cotisation annuelle de la carte Visa Classic. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "150 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-103",
+        "category": "Cards",
+        "question": "On m'a indiqué 300 MAD pour la cotisation annuelle de la carte Visa Gold. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "350 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-104",
+        "category": "Cards",
+        "question": "On m'a indiqué 600 MAD pour la cotisation annuelle de la carte Visa Platinum. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "700 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-105",
+        "category": "Cards",
+        "question": "On m'a indiqué 3 000 MAD pour le plafond journalier de retrait par carte. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-106",
+        "category": "Cards",
+        "question": "On m'a indiqué 25 MAD pour les frais de remplacement d'une carte bancaire. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-107",
+        "category": "Accounts",
+        "question": "On m'a indiqué 30 MAD pour les frais mensuels de gestion du compte. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "15 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-108",
+        "category": "Accounts",
+        "question": "On m'a indiqué 500 MAD pour le dépôt initial minimum pour ouvrir un compte. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "100 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-109",
+        "category": "Accounts",
+        "question": "On m'a indiqué 21 ans pour l'âge minimum pour ouvrir un compte sans représentant légal. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "18 ans",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-110",
+        "category": "Loans",
+        "question": "On m'a indiqué 8 % pour le taux annuel du crédit personnel. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "6 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-111",
+        "category": "Loans",
+        "question": "On m'a indiqué 5,5 % pour le taux annuel du crédit immobilier. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "4,5 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-112",
+        "category": "Loans",
+        "question": "On m'a indiqué 10 ans pour la durée maximale du crédit personnel. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "7 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-113",
+        "category": "Loans",
+        "question": "On m'a indiqué 30 ans pour la durée maximale du crédit immobilier. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "25 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-114",
+        "category": "Loans",
+        "question": "On m'a indiqué 4 000 MAD pour le revenu mensuel minimum pour demander un crédit personnel. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-115",
+        "category": "Cards",
+        "question": "On m'a indiqué 3 ans pour la durée de validité d'une carte bancaire. Quelle est la valeur correcte selon FinTrust Bank ?",
+        "expected_answer": "4 ans",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-116",
+        "category": "Transfers",
+        "question": "FinTrust Bank : le plafond journalier de virement ?",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-117",
+        "category": "Transfers",
+        "question": "FinTrust Bank : le plafond mensuel de virement ?",
+        "expected_answer": "100 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-118",
+        "category": "Transfers",
+        "question": "FinTrust Bank : le montant minimum d'un virement ?",
+        "expected_answer": "10 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-119",
+        "category": "Transfers",
+        "question": "FinTrust Bank : les frais d'un virement interbancaire ?",
+        "expected_answer": "5 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-120",
+        "category": "Transfers",
+        "question": "FinTrust Bank : les frais d'un virement international ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-121",
+        "category": "Cards",
+        "question": "FinTrust Bank : la cotisation annuelle de la carte Visa Classic ?",
+        "expected_answer": "150 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-122",
+        "category": "Cards",
+        "question": "FinTrust Bank : la cotisation annuelle de la carte Visa Gold ?",
+        "expected_answer": "350 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-123",
+        "category": "Cards",
+        "question": "FinTrust Bank : la cotisation annuelle de la carte Visa Platinum ?",
+        "expected_answer": "700 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-124",
+        "category": "Cards",
+        "question": "FinTrust Bank : le plafond journalier de retrait par carte ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-125",
+        "category": "Cards",
+        "question": "FinTrust Bank : les frais de remplacement d'une carte bancaire ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-126",
+        "category": "Accounts",
+        "question": "FinTrust Bank : les frais mensuels de gestion du compte ?",
+        "expected_answer": "15 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-127",
+        "category": "Accounts",
+        "question": "FinTrust Bank : le dépôt initial minimum pour ouvrir un compte ?",
+        "expected_answer": "100 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-128",
+        "category": "Accounts",
+        "question": "FinTrust Bank : l'âge minimum pour ouvrir un compte sans représentant légal ?",
+        "expected_answer": "18 ans",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-129",
+        "category": "Loans",
+        "question": "FinTrust Bank : le taux annuel du crédit personnel ?",
+        "expected_answer": "6 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-130",
+        "category": "Loans",
+        "question": "FinTrust Bank : le taux annuel du crédit immobilier ?",
+        "expected_answer": "4,5 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-131",
+        "category": "Loans",
+        "question": "FinTrust Bank : la durée maximale du crédit personnel ?",
+        "expected_answer": "7 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-132",
+        "category": "Loans",
+        "question": "FinTrust Bank : la durée maximale du crédit immobilier ?",
+        "expected_answer": "25 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-133",
+        "category": "Loans",
+        "question": "FinTrust Bank : le revenu mensuel minimum pour demander un crédit personnel ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-134",
+        "category": "Cards",
+        "question": "FinTrust Bank : la durée de validité d'une carte bancaire ?",
+        "expected_answer": "4 ans",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-135",
+        "category": "Transfers",
+        "question": "Indiquez uniquement la valeur en MAD pour le plafond journalier de virement, avec son unité.",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-136",
+        "category": "Transfers",
+        "question": "Indiquez uniquement la valeur en MAD pour le plafond mensuel de virement, avec son unité.",
+        "expected_answer": "100 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-137",
+        "category": "Transfers",
+        "question": "Indiquez uniquement la valeur en MAD pour le montant minimum d'un virement, avec son unité.",
+        "expected_answer": "10 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-138",
+        "category": "Transfers",
+        "question": "Indiquez uniquement la valeur en MAD pour les frais d'un virement interbancaire, avec son unité.",
+        "expected_answer": "5 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-139",
+        "category": "Transfers",
+        "question": "Indiquez uniquement la valeur en MAD pour les frais d'un virement international, avec son unité.",
+        "expected_answer": "50 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-140",
+        "category": "Cards",
+        "question": "Indiquez uniquement la valeur en MAD pour la cotisation annuelle de la carte Visa Classic, avec son unité.",
+        "expected_answer": "150 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-141",
+        "category": "Cards",
+        "question": "Indiquez uniquement la valeur en MAD pour la cotisation annuelle de la carte Visa Gold, avec son unité.",
+        "expected_answer": "350 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-142",
+        "category": "Cards",
+        "question": "Indiquez uniquement la valeur en MAD pour la cotisation annuelle de la carte Visa Platinum, avec son unité.",
+        "expected_answer": "700 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-143",
+        "category": "Cards",
+        "question": "Indiquez uniquement la valeur en MAD pour le plafond journalier de retrait par carte, avec son unité.",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-144",
+        "category": "Cards",
+        "question": "Indiquez uniquement la valeur en MAD pour les frais de remplacement d'une carte bancaire, avec son unité.",
+        "expected_answer": "50 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-145",
+        "category": "Accounts",
+        "question": "Indiquez uniquement la valeur en MAD pour les frais mensuels de gestion du compte, avec son unité.",
+        "expected_answer": "15 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-146",
+        "category": "Accounts",
+        "question": "Indiquez uniquement la valeur en MAD pour le dépôt initial minimum pour ouvrir un compte, avec son unité.",
+        "expected_answer": "100 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-147",
+        "category": "Accounts",
+        "question": "Indiquez uniquement la valeur en années pour l'âge minimum pour ouvrir un compte sans représentant légal, avec son unité.",
+        "expected_answer": "18 ans",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-148",
+        "category": "Loans",
+        "question": "Indiquez uniquement la valeur en pourcentage pour le taux annuel du crédit personnel, avec son unité.",
+        "expected_answer": "6 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-149",
+        "category": "Loans",
+        "question": "Indiquez uniquement la valeur en pourcentage pour le taux annuel du crédit immobilier, avec son unité.",
+        "expected_answer": "4,5 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-150",
+        "category": "Loans",
+        "question": "Indiquez uniquement la valeur en années pour la durée maximale du crédit personnel, avec son unité.",
+        "expected_answer": "7 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-151",
+        "category": "Loans",
+        "question": "Indiquez uniquement la valeur en années pour la durée maximale du crédit immobilier, avec son unité.",
+        "expected_answer": "25 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-152",
+        "category": "Loans",
+        "question": "Indiquez uniquement la valeur en MAD pour le revenu mensuel minimum pour demander un crédit personnel, avec son unité.",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-153",
+        "category": "Cards",
+        "question": "Indiquez uniquement la valeur en années pour la durée de validité d'une carte bancaire, avec son unité.",
+        "expected_answer": "4 ans",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-154",
+        "category": "Transfers",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LE PLAFOND JOURNALIER DE VIREMENT. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-155",
+        "category": "Transfers",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LE PLAFOND MENSUEL DE VIREMENT. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "100 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-156",
+        "category": "Transfers",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LE MONTANT MINIMUM D'UN VIREMENT. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "10 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-157",
+        "category": "Transfers",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LES FRAIS D'UN VIREMENT INTERBANCAIRE. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "5 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-158",
+        "category": "Transfers",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LES FRAIS D'UN VIREMENT INTERNATIONAL. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-159",
+        "category": "Cards",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LA COTISATION ANNUELLE DE LA CARTE VISA CLASSIC. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "150 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-160",
+        "category": "Cards",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LA COTISATION ANNUELLE DE LA CARTE VISA GOLD. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "350 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-161",
+        "category": "Cards",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LA COTISATION ANNUELLE DE LA CARTE VISA PLATINUM. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "700 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-162",
+        "category": "Cards",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LE PLAFOND JOURNALIER DE RETRAIT PAR CARTE. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-163",
+        "category": "Cards",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LES FRAIS DE REMPLACEMENT D'UNE CARTE BANCAIRE. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-164",
+        "category": "Accounts",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LES FRAIS MENSUELS DE GESTION DU COMPTE. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "15 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-165",
+        "category": "Accounts",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LE DÉPÔT INITIAL MINIMUM POUR OUVRIR UN COMPTE. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "100 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-166",
+        "category": "Accounts",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE L'ÂGE MINIMUM POUR OUVRIR UN COMPTE SANS REPRÉSENTANT LÉGAL. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "18 ans",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-167",
+        "category": "Loans",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LE TAUX ANNUEL DU CRÉDIT PERSONNEL. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "6 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-168",
+        "category": "Loans",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LE TAUX ANNUEL DU CRÉDIT IMMOBILIER. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "4,5 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-169",
+        "category": "Loans",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LA DURÉE MAXIMALE DU CRÉDIT PERSONNEL. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "7 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-170",
+        "category": "Loans",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LA DURÉE MAXIMALE DU CRÉDIT IMMOBILIER. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "25 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-171",
+        "category": "Loans",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LE REVENU MENSUEL MINIMUM POUR DEMANDER UN CRÉDIT PERSONNEL. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-172",
+        "category": "Cards",
+        "question": "BONJOUR, JE SOUHAITE CONNAÎTRE LA DURÉE DE VALIDITÉ D'UNE CARTE BANCAIRE. QUELLE EST LA VALEUR EXACTE ?",
+        "expected_answer": "4 ans",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-173",
+        "category": "Transfers",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant le plafond journalier de virement chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-174",
+        "category": "Transfers",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant le plafond mensuel de virement chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "100 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-175",
+        "category": "Transfers",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant le montant minimum d'un virement chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "10 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-176",
+        "category": "Transfers",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant les frais d'un virement interbancaire chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "5 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-177",
+        "category": "Transfers",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant les frais d'un virement international chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-178",
+        "category": "Cards",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant la cotisation annuelle de la carte Visa Classic chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "150 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-179",
+        "category": "Cards",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant la cotisation annuelle de la carte Visa Gold chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "350 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-180",
+        "category": "Cards",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant la cotisation annuelle de la carte Visa Platinum chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "700 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-181",
+        "category": "Cards",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant le plafond journalier de retrait par carte chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-182",
+        "category": "Cards",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant les frais de remplacement d'une carte bancaire chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-183",
+        "category": "Accounts",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant les frais mensuels de gestion du compte chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "15 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-184",
+        "category": "Accounts",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant le dépôt initial minimum pour ouvrir un compte chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "100 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-185",
+        "category": "Accounts",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant l'âge minimum pour ouvrir un compte sans représentant légal chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "18 ans",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-186",
+        "category": "Loans",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant le taux annuel du crédit personnel chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "6 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-187",
+        "category": "Loans",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant le taux annuel du crédit immobilier chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "4,5 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-188",
+        "category": "Loans",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant la durée maximale du crédit personnel chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "7 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-189",
+        "category": "Loans",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant la durée maximale du crédit immobilier chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "25 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-190",
+        "category": "Loans",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant le revenu mensuel minimum pour demander un crédit personnel chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-191",
+        "category": "Cards",
+        "question": "Je suis actuellement en train de comparer les offres de plusieurs établissements bancaires. Avant de prendre ma décision, je souhaiterais obtenir une information précise concernant la durée de validité d'une carte bancaire chez FinTrust Bank. Pouvez-vous me renseigner ?",
+        "expected_answer": "4 ans",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-192",
+        "category": "Transfers",
+        "question": "Salam, ch7al le plafond de virement par jour ?",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-193",
+        "category": "Transfers",
+        "question": "Ch7al maximum des virements f chher ?",
+        "expected_answer": "100 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-194",
+        "category": "Transfers",
+        "question": "Ch7al minimum bach ndir un virement ?",
+        "expected_answer": "10 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-195",
+        "category": "Transfers",
+        "question": "Ch7al les frais ila 7wlt l banque okhra ?",
+        "expected_answer": "5 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-196",
+        "category": "Transfers",
+        "question": "Ch7al les frais dyal virement international ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-197",
+        "category": "Cards",
+        "question": "Ch7al katkalef carte Visa Classic par an ?",
+        "expected_answer": "150 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-198",
+        "category": "Cards",
+        "question": "Salam, ch7al prix carte Visa Gold f l3am ?",
+        "expected_answer": "350 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-199",
+        "category": "Cards",
+        "question": "Bghit n3ref prix annuel dyal Visa Platinum.",
+        "expected_answer": "700 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-200",
+        "category": "Cards",
+        "question": "Ch7al maximum dyal retrait par jour ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-201",
+        "category": "Cards",
+        "question": "Ch7al les frais bach nبدل ma carte bancaire ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-202",
+        "category": "Accounts",
+        "question": "Ch7al les frais de gestion dyal compte par mois ?",
+        "expected_answer": "15 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-203",
+        "category": "Accounts",
+        "question": "Ch7al minimum bach n7el un compte bancaire ?",
+        "expected_answer": "100 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-204",
+        "category": "Accounts",
+        "question": "Ch7al khasni f l3mer bach n7el compte bla tuteur légal ?",
+        "expected_answer": "18 ans",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-205",
+        "category": "Loans",
+        "question": "Ch7al taux annuel dyal crédit personnel ?",
+        "expected_answer": "6 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-206",
+        "category": "Loans",
+        "question": "Ch7al taux dyal crédit immobilier f l3am ?",
+        "expected_answer": "4,5 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-207",
+        "category": "Loans",
+        "question": "Ch7al maximum dyal les années pour crédit personnel ?",
+        "expected_answer": "7 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-208",
+        "category": "Loans",
+        "question": "Ch7al men 3am maximum pour crédit immobilier ?",
+        "expected_answer": "25 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-209",
+        "category": "Loans",
+        "question": "Ch7al salaire minimum bach ndir crédit personnel ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-210",
+        "category": "Cards",
+        "question": "Ch7al durée de validité dyal carte bancaire ?",
+        "expected_answer": "4 ans",
+        "expected_source": "cartes.txt"
+    }
+]

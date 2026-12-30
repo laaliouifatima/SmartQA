@@ -1,0 +1,177 @@
+{
+    "summary": {
+        "execution_date": "2026-12-30T03:03:30.228151+00:00",
+        "updated_at": "2026-12-30T03:03:42.271922+00:00",
+        "total_tests": 3,
+        "passed": 2,
+        "failed": 0,
+        "errors": 1,
+        "pass_rate": 66.67,
+        "total_metrics": 5,
+        "passed_metrics": 5,
+        "failed_metrics": 0,
+        "average_answer_relevancy": 1.0,
+        "average_faithfulness": 1.0,
+        "average_response_time": 1.061,
+        "total_duration": 12.03,
+        "answer_relevancy_threshold": 0.8,
+        "faithfulness_threshold": 0.9
+    },
+    "results": [
+        {
+            "id": "TC-001",
+            "category": "Transfers",
+            "question": "Quel est le plafond journalier de virement ?",
+            "expected_answer": "20 000 MAD",
+            "expected_source": "virements.txt",
+            "actual_answer": "Le plafond journalier de virement est de 20 000 MAD.",
+            "model": "gemini-3.1-flash-lite",
+            "sources": [
+                {
+                    "source": "virements.txt",
+                    "score": 0.7307
+                },
+                {
+                    "source": "cartes.txt",
+                    "score": 0.6346
+                }
+            ],
+            "http_status": 200,
+            "response_time": 1.106,
+            "api_duration": 1.217,
+            "retrieval_time": 0.704,
+            "generation_time": 0.397,
+            "context_time": 0.0,
+            "metrics": [
+                {
+                    "metric": "Answer Relevancy",
+                    "score": 1.0,
+                    "threshold": 0.8,
+                    "passed": true,
+                    "status": "PASSED",
+                    "reason": null,
+                    "duration": 1.272
+                },
+                {
+                    "metric": "Faithfulness",
+                    "score": 1.0,
+                    "threshold": 0.9,
+                    "passed": true,
+                    "status": "PASSED",
+                    "reason": null,
+                    "duration": 2.417
+                }
+            ],
+            "total_metrics": 2,
+            "passed_metrics": 2,
+            "failed_metrics": 0,
+            "failure_reasons": [],
+            "status": "PASSED",
+            "error": null,
+            "duration": 4.911,
+            "executed_at": "2026-12-30T03:03:30.228607+00:00"
+        },
+        {
+            "id": "TC-007",
+            "category": "Cards",
+            "question": "Quels sont les frais annuels de la carte Visa Gold ?",
+            "expected_answer": "350 MAD",
+            "expected_source": "cartes.txt",
+            "actual_answer": "Les frais annuels de la carte Visa Gold sont de 350 MAD.",
+            "model": "gemini-3.1-flash-lite",
+            "sources": [
+                {
+                    "source": "cartes.txt",
+                    "score": 0.7259
+                },
+                {
+                    "source": "comptes.txt",
+                    "score": 0.6175
+                }
+            ],
+            "http_status": 200,
+            "response_time": 1.257,
+            "api_duration": 1.286,
+            "retrieval_time": 0.615,
+            "generation_time": 0.639,
+            "context_time": 0.0,
+            "metrics": [
+                {
+                    "metric": "Answer Relevancy",
+                    "score": 1.0,
+                    "threshold": 0.8,
+                    "passed": true,
+                    "status": "PASSED",
+                    "reason": null,
+                    "duration": 1.232
+                },
+                {
+                    "metric": "Faithfulness",
+                    "score": 1.0,
+                    "threshold": 0.9,
+                    "passed": true,
+                    "status": "PASSED",
+                    "reason": null,
+                    "duration": 2.218
+                }
+            ],
+            "total_metrics": 2,
+            "passed_metrics": 2,
+            "failed_metrics": 0,
+            "failure_reasons": [],
+            "status": "PASSED",
+            "error": null,
+            "duration": 4.739,
+            "executed_at": "2026-12-30T03:03:35.147946+00:00"
+        },
+        {
+            "id": "TC-015",
+            "category": "Loans",
+            "question": "Quel est le taux annuel du crédit immobilier ?",
+            "expected_answer": "4,5 %",
+            "expected_source": "credits.txt",
+            "actual_answer": "Le taux annuel du crédit immobilier est de 4,5 %.",
+            "model": "gemini-3.1-flash-lite",
+            "sources": [
+                {
+                    "source": "credits.txt",
+                    "score": 0.7068
+                },
+                {
+                    "source": "cartes.txt",
+                    "score": 0.5591
+                }
+            ],
+            "http_status": 200,
+            "response_time": 0.82,
+            "api_duration": 0.865,
+            "retrieval_time": 0.508,
+            "generation_time": 0.31,
+            "context_time": 0.0,
+            "metrics": [
+                {
+                    "metric": "Answer Relevancy",
+                    "score": 1.0,
+                    "threshold": 0.8,
+                    "passed": true,
+                    "status": "PASSED",
+                    "reason": null,
+                    "duration": 1.269
+                }
+            ],
+            "total_metrics": 2,
+            "passed_metrics": 1,
+            "failed_metrics": 0,
+            "failure_reasons": [],
+            "status": "ERROR",
+            "error": {
+                "stage": "Faithfulness",
+                "error_type": "GEMINI_RATE_LIMIT",
+                "error_message": "Gemini API rate limit or quota exceeded.",
+                "error_code": 429
+            },
+            "duration": 2.38,
+            "executed_at": "2026-12-30T03:03:39.891587+00:00"
+        }
+    ]
+}

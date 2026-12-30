@@ -1,0 +1,9 @@
+FinTrust Bank - Cartes bancaires
+
+Carte Visa Classic : 150 MAD par an.
+Carte Visa Gold : 350 MAD par an.
+Carte Visa Platinum : 700 MAD par an.
+
+Le plafond de retrait journalier est de 5 000 MAD.
+Les frais de remplacement d'une carte sont de 50 MAD.
+La validité d'une carte bancaire est de 4 ans.

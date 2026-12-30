@@ -1,0 +1,142 @@
+[
+    {
+        "id": "TC-001",
+        "category": "Transfers",
+        "question": "Quel est le plafond journalier de virement ?",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-002",
+        "category": "Transfers",
+        "question": "Quel est le plafond mensuel de virement ?",
+        "expected_answer": "100 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-003",
+        "category": "Transfers",
+        "question": "Quel est le montant minimum d'un virement ?",
+        "expected_answer": "10 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-004",
+        "category": "Transfers",
+        "question": "Combien coûte un virement interbancaire ?",
+        "expected_answer": "5 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-005",
+        "category": "Transfers",
+        "question": "Combien coûte un virement international ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-006",
+        "category": "Cards",
+        "question": "Quels sont les frais annuels de la carte Visa Classic ?",
+        "expected_answer": "150 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-007",
+        "category": "Cards",
+        "question": "Quels sont les frais annuels de la carte Visa Gold ?",
+        "expected_answer": "350 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-008",
+        "category": "Cards",
+        "question": "Combien coûte la carte Visa Platinum par an ?",
+        "expected_answer": "700 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-009",
+        "category": "Cards",
+        "question": "Quel est le plafond de retrait journalier ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-010",
+        "category": "Cards",
+        "question": "Combien coûte le remplacement d'une carte bancaire ?",
+        "expected_answer": "50 MAD",
+        "expected_source": "cartes.txt"
+    },
+    {
+        "id": "TC-011",
+        "category": "Accounts",
+        "question": "Quels sont les frais mensuels de gestion du compte ?",
+        "expected_answer": "15 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-012",
+        "category": "Accounts",
+        "question": "Quel est le dépôt initial minimum ?",
+        "expected_answer": "100 MAD",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-013",
+        "category": "Accounts",
+        "question": "Quel est l'âge minimum pour ouvrir un compte sans représentant légal ?",
+        "expected_answer": "18 ans",
+        "expected_source": "comptes.txt"
+    },
+    {
+        "id": "TC-014",
+        "category": "Loans",
+        "question": "Quel est le taux annuel du crédit personnel ?",
+        "expected_answer": "6 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-015",
+        "category": "Loans",
+        "question": "Quel est le taux annuel du crédit immobilier ?",
+        "expected_answer": "4,5 %",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-016",
+        "category": "Loans",
+        "question": "Quelle est la durée maximale du crédit personnel ?",
+        "expected_answer": "7 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-017",
+        "category": "Loans",
+        "question": "Quelle est la durée maximale du crédit immobilier ?",
+        "expected_answer": "25 ans",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-018",
+        "category": "Loans",
+        "question": "Quel est le revenu mensuel minimum pour demander un crédit personnel ?",
+        "expected_answer": "5 000 MAD",
+        "expected_source": "credits.txt"
+    },
+    {
+        "id": "TC-019",
+        "category": "Semantic Search",
+        "question": "Combien d'argent puis-je envoyer chaque jour ?",
+        "expected_answer": "20 000 MAD",
+        "expected_source": "virements.txt"
+    },
+    {
+        "id": "TC-020",
+        "category": "Semantic Search",
+        "question": "Pendant combien de temps ma carte bancaire reste-t-elle valable ?",
+        "expected_answer": "4 ans",
+        "expected_source": "cartes.txt"
+    }
+]
