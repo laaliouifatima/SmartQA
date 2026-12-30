@@ -1,19 +1,19 @@
 {
     "summary": {
-        "execution_date": "2026-12-30T03:03:30.228151+00:00",
-        "updated_at": "2026-12-30T03:03:42.271922+00:00",
+        "execution_date": "2026-12-30T06:29:58.846145+00:00",
+        "updated_at": "2026-12-30T06:36:42.079486+00:00",
         "total_tests": 3,
-        "passed": 2,
+        "passed": 3,
         "failed": 0,
-        "errors": 1,
-        "pass_rate": 66.67,
-        "total_metrics": 5,
-        "passed_metrics": 5,
+        "errors": 0,
+        "pass_rate": 100.0,
+        "total_metrics": 6,
+        "passed_metrics": 6,
         "failed_metrics": 0,
         "average_answer_relevancy": 1.0,
         "average_faithfulness": 1.0,
-        "average_response_time": 1.061,
-        "total_duration": 12.03,
+        "average_response_time": 2.583,
+        "total_duration": 403.22,
         "answer_relevancy_threshold": 0.8,
         "faithfulness_threshold": 0.9
     },
@@ -37,10 +37,10 @@
                 }
             ],
             "http_status": 200,
-            "response_time": 1.106,
-            "api_duration": 1.217,
-            "retrieval_time": 0.704,
-            "generation_time": 0.397,
+            "response_time": 1.067,
+            "api_duration": 1.186,
+            "retrieval_time": 0.425,
+            "generation_time": 0.639,
             "context_time": 0.0,
             "metrics": [
                 {
@@ -50,7 +50,7 @@
                     "passed": true,
                     "status": "PASSED",
                     "reason": null,
-                    "duration": 1.272
+                    "duration": 17.265
                 },
                 {
                     "metric": "Faithfulness",
@@ -59,7 +59,7 @@
                     "passed": true,
                     "status": "PASSED",
                     "reason": null,
-                    "duration": 2.417
+                    "duration": 140.266
                 }
             ],
             "total_metrics": 2,
@@ -68,8 +68,8 @@
             "failure_reasons": [],
             "status": "PASSED",
             "error": null,
-            "duration": 4.911,
-            "executed_at": "2026-12-30T03:03:30.228607+00:00"
+            "duration": 158.741,
+            "executed_at": "2026-12-30T06:29:58.846641+00:00"
         },
         {
             "id": "TC-007",
@@ -90,10 +90,10 @@
                 }
             ],
             "http_status": 200,
-            "response_time": 1.257,
-            "api_duration": 1.286,
-            "retrieval_time": 0.615,
-            "generation_time": 0.639,
+            "response_time": 5.821,
+            "api_duration": 5.844,
+            "retrieval_time": 0.523,
+            "generation_time": 5.293,
             "context_time": 0.0,
             "metrics": [
                 {
@@ -103,7 +103,7 @@
                     "passed": true,
                     "status": "PASSED",
                     "reason": null,
-                    "duration": 1.232
+                    "duration": 27.582
                 },
                 {
                     "metric": "Faithfulness",
@@ -112,7 +112,7 @@
                     "passed": true,
                     "status": "PASSED",
                     "reason": null,
-                    "duration": 2.218
+                    "duration": 50.396
                 }
             ],
             "total_metrics": 2,
@@ -121,8 +121,8 @@
             "failure_reasons": [],
             "status": "PASSED",
             "error": null,
-            "duration": 4.739,
-            "executed_at": "2026-12-30T03:03:35.147946+00:00"
+            "duration": 83.826,
+            "executed_at": "2026-12-30T06:32:37.594708+00:00"
         },
         {
             "id": "TC-015",
@@ -143,10 +143,10 @@
                 }
             ],
             "http_status": 200,
-            "response_time": 0.82,
-            "api_duration": 0.865,
-            "retrieval_time": 0.508,
-            "generation_time": 0.31,
+            "response_time": 0.86,
+            "api_duration": 0.883,
+            "retrieval_time": 0.426,
+            "generation_time": 0.431,
             "context_time": 0.0,
             "metrics": [
                 {
@@ -156,22 +156,26 @@
                     "passed": true,
                     "status": "PASSED",
                     "reason": null,
-                    "duration": 1.269
+                    "duration": 32.86
+                },
+                {
+                    "metric": "Faithfulness",
+                    "score": 1.0,
+                    "threshold": 0.9,
+                    "passed": true,
+                    "status": "PASSED",
+                    "reason": null,
+                    "duration": 126.906
                 }
             ],
             "total_metrics": 2,
-            "passed_metrics": 1,
+            "passed_metrics": 2,
             "failed_metrics": 0,
             "failure_reasons": [],
-            "status": "ERROR",
-            "error": {
-                "stage": "Faithfulness",
-                "error_type": "GEMINI_RATE_LIMIT",
-                "error_message": "Gemini API rate limit or quota exceeded.",
-                "error_code": 429
-            },
-            "duration": 2.38,
-            "executed_at": "2026-12-30T03:03:39.891587+00:00"
+            "status": "PASSED",
+            "error": null,
+            "duration": 160.653,
+            "executed_at": "2026-12-30T06:34:01.426257+00:00"
         }
     ]
 }
